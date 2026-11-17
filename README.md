@@ -10,10 +10,6 @@
 </div>
 <br>
 <div align="center">
-
-<a href="https://discord.com/users/1552705374555996181">
-<img src="https://img.shields.io/badge/Discord-Kiwer-7289da?style=for-the-badge&logo=discord">
-</a>
  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="mailto:mrq.backend@gmail.com">
 <img src="https://img.shields.io/badge/mail-333333?style=for-the-badge&logo=gmail&logoColor=red">
